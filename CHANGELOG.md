@@ -2,6 +2,11 @@ Version 2.1.21 (upcoming)
   * Packaged JRPN 15 and 16 as flatpak; posted to flathub
   * Packeged as PWA (Progressive Web App)
   * Build web version with WASM enabled
+  * Add host platform info to internals screen (issue 167)
+  * Fix fuzzy logo on Linux (issue 165)
+  * Fix label on Linux/ARM for PI and Delta blue key (issue 164)
+  * Improve appearance of program listings (issue 162)
+  * Change menu label for config file (issue 161)
 
 Version 2.1.20 - June 2026
   * Floating point entry fidelity improvements in Grow LCD mode:  Issue 141
